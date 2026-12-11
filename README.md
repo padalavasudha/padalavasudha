@@ -31,7 +31,3 @@ const me = {
     ]
 }
 ```
-
-## Find me elsewhere
-
-[Portfolio](https://vasudhapadala.pro)
