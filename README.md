@@ -7,7 +7,8 @@ Exploring the intersection of security, AI, and systems.
 ```javascript
 const me = {
     code: [
-        "Python", "C", "Rust", "Bash","SQL", "JavaScript", "TypeScript"
+        "Python", "C", "Rust", "Bash",
+        "SQL", "JavaScript", "TypeScript"
     ],
 
     frameworks: [
@@ -15,15 +16,18 @@ const me = {
     ],
 
     experience: [
-        "Identity & Access Management", "Cryptography & PKI", "Network & Cloud Security", "Security Architecture", "Vulnerability Investigation","Security Automation"
+        "Identity & Access Management", "Cryptography & PKI", "Network & Cloud Security",
+        "Security Architecture", "Vulnerability Investigation","Security Automation"
     ],
 
     research: [
-        "Agentic AI Security", "LLM Memory Poisoning", "Adversarial Machine Learning", "Prompt Injection", "Agent Authorization"
+        "Agentic AI Security", "LLM Memory Poisoning", "Adversarial Machine Learning",
+        "Prompt Injection", "Agent Authorization"
     ],
 
     interests: [
-        "Systems Security", "Memory Safety & Fuzzing","Application Security", "Vulnerability Research", "Secure Software Engineering"
+        "Systems Security", "Memory Safety & Fuzzing","Application Security",
+        "Vulnerability Research", "Secure Software Engineering"
     ]
 }
 ```
